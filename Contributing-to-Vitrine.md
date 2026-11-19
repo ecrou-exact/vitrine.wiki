@@ -1,4 +1,4 @@
-# Contributing to Vitrine
+
 
 Thanks for your interest in contributing! Please read the [Code of Conduct](CODE_OF_CONDUCT.md) first.
 
